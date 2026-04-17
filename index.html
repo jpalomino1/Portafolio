@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juana Palomino — Backend Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Hamburger for mobile -->
+  <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- Sidebar overlay for mobile -->
+  <div class="sidebar-overlay" id="overlay"></div>
+
+  <!-- ─── SIDEBAR ─────────────────────────────────────────── -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <img src="logo.png" alt="Logo" class="logo-img">
+      <span class="logo-name">Juana<br>Palomino</span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#hero"       class="nav-link active" data-section="hero">Inicio</a>
+      <a href="#about"      class="nav-link" data-section="about">Sobre mí</a>
+      <a href="#skills"     class="nav-link" data-section="skills">Habilidades</a>
+      <a href="#projects"   class="nav-link" data-section="projects">Proyectos</a>
+      <a href="#education"  class="nav-link" data-section="education">Educación</a>
+      <a href="#contact"    class="nav-link" data-section="contact">Contacto</a>
+    </nav>
+
+    <a href="CV_Juana_Palomino.pdf" class="cv-btn" id="downloadCV" download="CV_Juana_Palomino.pdf">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+    </svg>
+      Descargar CV
+    </a>
+
+    <div class="sidebar-decor"></div>
+  </aside>
+
+  <!-- ─── MAIN CONTENT ─────────────────────────────────────── -->
+  <main class="main-content">
+
+  <!-- HERO -->
+  <section id="hero" class="section hero-section">
+
+    <div class="hero-text">
+      <p class="hero-eyebrow">Backend Developer</p>
+
+      <h1 class="hero-name">
+        Juana<br><em>Palomino</em>
+      </h1>
+
+      <p class="hero-tagline">
+        Apasionada por bases de datos<br>
+        y desarrollo de sistemas eficientes
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Ver proyectos</a>
+        <a href="#contact" class="btn btn-ghost">Contactarme</a>
+      </div>
+    </div>
+
+    <!-- IMAGEN (ARREGLADA) -->
+    <div class="hero-image-wrap">
+
+      <div class="hero-img-container">
+        <img 
+          src="img_cv_juana.jpeg" 
+          alt="Juana Palomino" 
+          class="hero-photo" 
+        />
+      </div>
+
+      <div class="hero-img-deco"></div>
+    </div>
+
+   
+
+  </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="about" class="section about-section">
+  <div class="section-label">01 — Sobre mí</div>
+
+  <div class="about-grid">
+
+    <div class="about-heading">
+      <h2>Construyo el<br><em>backend</em><br>de ideas</h2>
+    </div>
+
+    <div class="about-body">
+
+      <p>Soy Juana Palomino, Técnica en Informática enfocada en desarrollo backend y bases de datos.</p>
+
+      <p>Me interesa crear sistemas eficientes, escalables y bien estructurados.</p>
+
+      <p>Próximamente comenzaré Ingeniería en Informática para seguir creciendo profesionalmente.</p>
+
+      <div class="about-chips">
+        <span class="chip">Inglés B2</span>
+        <span class="chip">Backend</span>
+        <span class="chip">Bases de datos</span>
+        <span class="chip">Sistemas</span>
+        
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+    <!-- HABILIDADES -->
+    <section id="skills" class="section skills-section">
+      <div class="section-label">02 — Habilidades</div>
+      <h2 class="section-title">Stack<br><em>técnico</em></h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </span>
+            Frontend
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-dot"></span>HTML</li>
+            <li><span class="skill-dot"></span>CSS</li>
+            <li><span class="skill-dot"></span>JavaScript</li>
+            <li><span class="skill-dot"></span>Bootstrap</li>
+          </ul>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </span>
+            Backend
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-dot"></span>PHP</li>
+            <li><span class="skill-dot"></span>Java</li>
+            <li><span class="skill-dot"></span>C++</li>
+            <li><span class="skill-dot"></span>Python</li>
+          </ul>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </span>
+            Bases de datos
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-dot"></span>MySQL</li>
+            <li><span class="skill-dot"></span>phpMyAdmin</li>
+            <li><span class="skill-dot"></span>DB Browser</li>
+          </ul>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </span>
+            Otros
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-dot"></span>Figma</li>
+            <li><span class="skill-dot"></span>Metodologías Agile</li>
+            <li><span class="skill-dot"></span>Paquete Office</li>
+            <li><span class="skill-dot"></span>Impresión 3D</li>
+            <li><span class="skill-dot"></span>Robótica</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="projects" class="section projects-section">
+  <div class="section-label">03 — Proyectos</div>
+  <h2 class="section-title">Trabajo<br><em>destacado</em></h2>
+
+  <div class="projects-grid">
+
+    <article class="project-card">
+      <div class="project-number">01</div>
+      <h3 class="project-title">Gestión de Stock — Kiosco</h3>
+      <p class="project-desc">Sistema integral para el control de inventario, ventas y proveedores diseñado para optimizar el flujo de un kiosco.</p>
+      <div class="project-tags">
+        <span class="tag">Lovable</span>
+        <span class="tag">Database</span>
+        <span class="tag">Product Management</span>
+      </div>
+      <a href="https://laesquinadelsoll.lovable.app/" class="project-link" target="_blank" rel="noopener">
+        Ver proyecto
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </a>
+    </article>
+
+    <article class="project-card">
+      <div class="project-number">02</div>
+      <h3 class="project-title">Registro de Salud Alimentaria</h3>
+      <p class="project-desc">Aplicación para el registro y gestión de perfiles de personas celíacas, intolerantes y alérgicas al gluten.</p>
+      <div class="project-tags">
+        <span class="tag">HealthTech</span>
+        <span class="tag">Lovable</span>
+        <span class="tag">UX/UI</span>
+      </div>
+      <a href="https://registroalimentario.lovable.app/" class="project-link" target="_blank" rel="noopener">
+        Ver proyecto
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </a>
+    </article>
+
+    <article class="project-card">
+      <div class="project-number">03</div>
+      <h3 class="project-title">La Pinocha Chocolates</h3>
+      <p class="project-desc">Landing page estática institucional para chocolatería, enfocada en una experiencia visual elegante y moderna.</p>
+      <div class="project-tags">
+        <span class="tag">Landing Page</span>
+        <span class="tag">Web Design</span>
+        <span class="tag">Lovable</span>
+      </div>
+      <a href="https://lapinocha-chocolates-web.lovable.app/" class="project-link" target="_blank" rel="noopener">
+        Ver proyecto
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </a>
+    </article>
+
+  </div>
+</section>
+
+    <!-- EDUCACIÓN -->
+    <section id="education" class="section education-section">
+      <div class="section-label">04 — Educación</div>
+      <h2 class="section-title">Formación<br><em>&amp; Cursos</em></h2>
+
+      <div class="education-timeline">
+
+        <div class="edu-item">
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <span class="edu-source">Formación técnica</span>
+            <h3>Técnica en Orientación en Informática Personal y Profesional</h3>
+            <p>Desarrollo de competencias en programación, bases de datos y sistemas de información.</p>
+          </div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <span class="edu-source">Platzi</span>
+            <h3>Creación de páginas web con IA</h3>
+            <p>Uso de herramientas de inteligencia artificial para el desarrollo ágil de interfaces web.</p>
+          </div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <span class="edu-source">Platzi</span>
+            <h3>Curso Lovable</h3>
+            <p>Desarrollo de aplicaciones web utilizando la plataforma Lovable.</p>
+          </div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <span class="edu-source">Platzi</span>
+            <h3>Programación básica</h3>
+            <p>Fundamentos de algoritmia, lógica de programación y resolución de problemas.</p>
+          </div>
+        </div>
+
+        <div class="edu-item edu-highlight">
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <span class="edu-source">Extracurricular</span>
+            <h3>Robótica — Concurso Apolo Internacional</h3>
+            <p>Diseño y programación de robots, participación en competencias nacionales e internacionales.</p>
+            <span class="edu-badge">Concurso Apolo Internacional</span>
+          </div>
+        </div>
+
+        <div class="edu-item edu-future">
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <span class="edu-source">Próximamente</span>
+            <h3>Ingeniería en Informática</h3>
+            <p>Inicio de carrera universitaria para profundizar en ciencias de la computación y desarrollo de software.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contact" class="section contact-section">
+      <div class="section-label">05 — Contacto</div>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <h2>Hablemos<br><em>juntos</em></h2>
+          <p>¿Tenés un proyecto en mente o querés conectar? Estoy disponible para nuevas oportunidades.</p>
+      <a href="https://wa.me/5491167960672?text=Hola%20Juana!%20Quiero%20hacerte%20una%20consulta" class="btn btn-primary" target="_blank">
+        Enviar un mensaje
+      </a>
+     </div>
+        <div class="contact-links">
+          <a href="mailto:juanapalomino1702@gmail.com" class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">juanapalomino1702@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/juana-palomino-7b2a313a4" target="_blank" rel="noopener" class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">Juana Palomino</span>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/juani_palomino" target="_blank" rel="noopener" class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Instagram</span>
+              <span class="contact-value">@juani_palomino</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© 2026 Juana Palomino</span>
+      <span> Backend Developer</span>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
